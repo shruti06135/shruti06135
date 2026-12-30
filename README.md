@@ -18,10 +18,9 @@ I'm a student and technology enthusiast who enjoys exploring new ideas, learning
 
 I'd love to connect, exchange ideas, or collaborate on something interesting!
 
-- 💼 **LinkedIn:** [Shruti Garg](YOUR_LINKEDIN_URL)
-- 🌍 **Portfolio:** [Visit My Portfolio](YOUR_PORTFOLIO_URL)
-- 📧 **Email:** [YOUR_EMAIL](mailto:YOUR_EMAIL)
+- 💼 **LinkedIn:** [Shruti Garg](linkedin.com/in/shrutigarg06135)
+- 📧 **Email:** [ shrutigarg06135@gmail.com](mailto:shrutigarg06135@gmail.com)
 
 ---
-
+<!-- - 🌍 **Portfolio:** [Visit My Portfolio](YOUR_PORTFOLIO_URL) -->
 Thanks for stopping by! Happy exploring! ✨
